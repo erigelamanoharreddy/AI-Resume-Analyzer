@@ -1,0 +1,94 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.75in,bottom=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+
+\begin{document}
+
+\begin{center}
+{\Large \textbf{ERIGELA MANOHAR REDDY}}\\
+Avadi, Chennai \\ 
++91 6281819471 \\ 
+\href{mailto:erigelamanoharreddy@gmail.com}{erigelamanoharreddy@gmail.com} \\ 
+\href{https://www.linkedin.com/in/erigela-manohar-reddy2712}{LinkedIn} \quad
+\href{https://github.com/erigelamanoharreddy}{GitHub}
+\end{center}
+
+\section*{Objective}
+Highly motivated Software Engineering aspirant and ECE student with a strong foundation in Python, SQL, and Machine Learning. Eager to contribute to innovative projects at scale, utilizing my skills in IoT and Full-Stack development to solve real-world problems. Committed to continuous learning and achieving organizational excellence through technical rigor.
+
+\section*{Education}
+
+\textbf{Vel Tech Rangarajan Dr. Sagunthala R\&D Institute of Science and Technology} \hfill 2023--2027 \\
+B.Tech in Electronics \& Communication Engineering \\
+CGPA: 7.40
+
+\textbf{Pragna Junior College (BIEAP)} \hfill 2021--2023 \\
+Intermediate (MPC) \\
+CGPA: 6.70
+
+\section*{Skills}
+
+\textbf{Programming Languages:}
+Python (Intermediate), SQL, HTML5, CSS3, C++ (Foundations)
+
+\textbf{Technologies \& Tools:}
+Machine Learning (CNN), IoT Systems, Git, GitHub, MySQL, Arduino
+
+\textbf{Soft Skills:}
+Time Management, Leadership, Problem-Solving, Cross-functional Teamwork
+
+\section*{Professional Experience}
+
+\textbf{KaaShiv Info Tech, Chennai} \hfill In-plant Training \\
+\textit{IoT Intern (On-site)}
+
+\begin{itemize}[leftmargin=*]
+\item Developed and implemented IoT-based environmental monitoring solutions using microcontrollers and cloud platforms, achieving a 20\% improvement in sensor data logging efficiency.
+\item Integrated diverse hardware sensors with cloud-based dashboards to provide real-time visualization of environmental metrics.
+\item Enhanced system reliability by 15\% through optimized firmware debugging and network communication protocols.
+\end{itemize}
+
+\section*{Projects}
+
+\textbf{Speech Emotion Recognition | Python, Machine Learning, CNN}
+
+\begin{itemize}[leftmargin=*]
+\item Engineered a machine learning model to classify human emotions from audio signals using CNNs, achieving high accuracy across 5+ emotional categories.
+\item Preprocessed diverse audio datasets by extracting MFCCs and Mel-spectrograms, reducing feature noise by 25\% for cleaner model input.
+\end{itemize}
+
+\textbf{Leaf Disease Classification | Capsule Networks, Deep Learning}
+
+\begin{itemize}[leftmargin=*]
+\item Developed an advanced neural network for plant disease detection using Capsule Networks, preserving spatial hierarchies to increase classification accuracy by 12\% over traditional CNNs.
+\item Automated the detection process to support precision agriculture, enabling faster response times for crop management.
+\end{itemize}
+
+\textbf{Smart Home IoT Dashboard | Python, Flask, MQTT}
+
+\begin{itemize}[leftmargin=*]
+\item Built a web-based dashboard to control home appliances remotely via MQTT protocol, managing concurrent requests with sub-200ms latency.
+\item Implemented user authentication and real-time power consumption tracking, resulting in a 10\% reduction in simulated energy waste.
+\end{itemize}
+
+\section*{Certifications}
+
+\begin{itemize}[leftmargin=*]
+\item MathWorks Virtual Internship – Applied MATLAB for signal processing and system modeling.
+\item MySQL Basics Certification – Specialized in relational database design and complex query optimization.
+\item Python Programming (Foundations) – Certified in algorithmic logic and object-oriented programming.
+\end{itemize}
+
+\section*{Achievements \& Hobbies}
+
+\begin{itemize}[leftmargin=*]
+\item Technical Lead – Coordinated a team of 4 for a college-level IoT workshop.
+\item Active cricket player and enthusiast with strong collaborative and strategic thinking skills.
+\end{itemize}
+
+\end{document}
